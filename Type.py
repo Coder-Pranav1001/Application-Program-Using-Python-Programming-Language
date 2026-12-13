@@ -1,5 +1,5 @@
 """
-    Description :- type() and id functions
+    Description :- type() and id() functions
 	Author :- Pranav R Sonawane
 """ 
 Age = 37
